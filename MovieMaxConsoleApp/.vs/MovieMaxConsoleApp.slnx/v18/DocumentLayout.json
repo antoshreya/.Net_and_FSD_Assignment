@@ -1,0 +1,588 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Anto Shreya\\OneDrive\\Desktop\\FSD_Assignment\\MovieMaxConsoleApp\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{815550ED-6BBA-4D2F-A85A-D2F6570DA644}|..\\Common booking workflow\\Common booking workflow.csproj|c:\\users\\anto shreya\\onedrive\\desktop\\fsd_assignment\\common booking workflow\\readme.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{815550ED-6BBA-4D2F-A85A-D2F6570DA644}|..\\Common booking workflow\\Common booking workflow.csproj|c:\\users\\anto shreya\\onedrive\\desktop\\fsd_assignment\\common booking workflow\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{815550ED-6BBA-4D2F-A85A-D2F6570DA644}|..\\Common booking workflow\\Common booking workflow.csproj|c:\\users\\anto shreya\\onedrive\\desktop\\fsd_assignment\\common booking workflow\\services\\bookingservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{815550ED-6BBA-4D2F-A85A-D2F6570DA644}|..\\Common booking workflow\\Common booking workflow.csproj|c:\\users\\anto shreya\\onedrive\\desktop\\fsd_assignment\\common booking workflow\\services\\bookingvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{815550ED-6BBA-4D2F-A85A-D2F6570DA644}|..\\Common booking workflow\\Common booking workflow.csproj|c:\\users\\anto shreya\\onedrive\\desktop\\fsd_assignment\\common booking workflow\\adapters\\legacyhoteladapter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{815550ED-6BBA-4D2F-A85A-D2F6570DA644}|..\\Common booking workflow\\Common booking workflow.csproj|c:\\users\\anto shreya\\onedrive\\desktop\\fsd_assignment\\common booking workflow\\providers\\legacyhotelprovider.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{815550ED-6BBA-4D2F-A85A-D2F6570DA644}|..\\Common booking workflow\\Common booking workflow.csproj|c:\\users\\anto shreya\\onedrive\\desktop\\fsd_assignment\\common booking workflow\\providers\\internalhotelprovider.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{815550ED-6BBA-4D2F-A85A-D2F6570DA644}|..\\Common booking workflow\\Common booking workflow.csproj|c:\\users\\anto shreya\\onedrive\\desktop\\fsd_assignment\\common booking workflow\\providers\\ihotelbookingprovider.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{815550ED-6BBA-4D2F-A85A-D2F6570DA644}|..\\Common booking workflow\\Common booking workflow.csproj|c:\\users\\anto shreya\\onedrive\\desktop\\fsd_assignment\\common booking workflow\\models\\legacybookingresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{815550ED-6BBA-4D2F-A85A-D2F6570DA644}|..\\Common booking workflow\\Common booking workflow.csproj|c:\\users\\anto shreya\\onedrive\\desktop\\fsd_assignment\\common booking workflow\\models\\legacybookingrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{815550ED-6BBA-4D2F-A85A-D2F6570DA644}|..\\Common booking workflow\\Common booking workflow.csproj|c:\\users\\anto shreya\\onedrive\\desktop\\fsd_assignment\\common booking workflow\\models\\bookinghistory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{815550ED-6BBA-4D2F-A85A-D2F6570DA644}|..\\Common booking workflow\\Common booking workflow.csproj|c:\\users\\anto shreya\\onedrive\\desktop\\fsd_assignment\\common booking workflow\\models\\bookingresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{815550ED-6BBA-4D2F-A85A-D2F6570DA644}|..\\Common booking workflow\\Common booking workflow.csproj|c:\\users\\anto shreya\\onedrive\\desktop\\fsd_assignment\\common booking workflow\\models\\bookingrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4BF40BC6-4067-4BC8-A453-9B662CD4C44E}|..\\Equipment Monitor\\Equipment Monitor.csproj|c:\\users\\anto shreya\\onedrive\\desktop\\fsd_assignment\\equipment monitor\\observers\\iequipmentobserver.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4BF40BC6-4067-4BC8-A453-9B662CD4C44E}|..\\Equipment Monitor\\Equipment Monitor.csproj|c:\\users\\anto shreya\\onedrive\\desktop\\fsd_assignment\\equipment monitor\\observers\\equipmentstatusnotification.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4BF40BC6-4067-4BC8-A453-9B662CD4C44E}|..\\Equipment Monitor\\Equipment Monitor.csproj|c:\\users\\anto shreya\\onedrive\\desktop\\fsd_assignment\\equipment monitor\\readme.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4BF40BC6-4067-4BC8-A453-9B662CD4C44E}|..\\Equipment Monitor\\Equipment Monitor.csproj|c:\\users\\anto shreya\\onedrive\\desktop\\fsd_assignment\\equipment monitor\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4BF40BC6-4067-4BC8-A453-9B662CD4C44E}|..\\Equipment Monitor\\Equipment Monitor.csproj|c:\\users\\anto shreya\\onedrive\\desktop\\fsd_assignment\\equipment monitor\\publisher\\equipmentmonitor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4BF40BC6-4067-4BC8-A453-9B662CD4C44E}|..\\Equipment Monitor\\Equipment Monitor.csproj|c:\\users\\anto shreya\\onedrive\\desktop\\fsd_assignment\\equipment monitor\\observers\\failingobserver.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4BF40BC6-4067-4BC8-A453-9B662CD4C44E}|..\\Equipment Monitor\\Equipment Monitor.csproj|c:\\users\\anto shreya\\onedrive\\desktop\\fsd_assignment\\equipment monitor\\observers\\safetyobserver.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4BF40BC6-4067-4BC8-A453-9B662CD4C44E}|..\\Equipment Monitor\\Equipment Monitor.csproj|c:\\users\\anto shreya\\onedrive\\desktop\\fsd_assignment\\equipment monitor\\observers\\auditdepartmentobserver.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4BF40BC6-4067-4BC8-A453-9B662CD4C44E}|..\\Equipment Monitor\\Equipment Monitor.csproj|c:\\users\\anto shreya\\onedrive\\desktop\\fsd_assignment\\equipment monitor\\observers\\productiondashboardobserver.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4BF40BC6-4067-4BC8-A453-9B662CD4C44E}|..\\Equipment Monitor\\Equipment Monitor.csproj|c:\\users\\anto shreya\\onedrive\\desktop\\fsd_assignment\\equipment monitor\\observers\\maintenanceobserver.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4BF40BC6-4067-4BC8-A453-9B662CD4C44E}|..\\Equipment Monitor\\Equipment Monitor.csproj|c:\\users\\anto shreya\\onedrive\\desktop\\fsd_assignment\\equipment monitor\\models\\equipmentstatus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4BF40BC6-4067-4BC8-A453-9B662CD4C44E}|..\\Equipment Monitor\\Equipment Monitor.csproj|c:\\users\\anto shreya\\onedrive\\desktop\\fsd_assignment\\equipment monitor\\models\\equipment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D2BC6744-ECA1-4758-A662-D11876CBDA23}|..\\FacilityCare\\FacilityCare.csproj|c:\\users\\anto shreya\\onedrive\\desktop\\fsd_assignment\\facilitycare\\class-diagram.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D2BC6744-ECA1-4758-A662-D11876CBDA23}|..\\FacilityCare\\FacilityCare.csproj|c:\\users\\anto shreya\\onedrive\\desktop\\fsd_assignment\\facilitycare\\readme.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D2BC6744-ECA1-4758-A662-D11876CBDA23}|..\\FacilityCare\\FacilityCare.csproj|c:\\users\\anto shreya\\onedrive\\desktop\\fsd_assignment\\facilitycare\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D2BC6744-ECA1-4758-A662-D11876CBDA23}|..\\FacilityCare\\FacilityCare.csproj|c:\\users\\anto shreya\\onedrive\\desktop\\fsd_assignment\\facilitycare\\modules\\securitymodule.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D2BC6744-ECA1-4758-A662-D11876CBDA23}|..\\FacilityCare\\FacilityCare.csproj|c:\\users\\anto shreya\\onedrive\\desktop\\fsd_assignment\\facilitycare\\modules\\maintenancemodule.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D2BC6744-ECA1-4758-A662-D11876CBDA23}|..\\FacilityCare\\FacilityCare.csproj|c:\\users\\anto shreya\\onedrive\\desktop\\fsd_assignment\\facilitycare\\modules\\visitormanagement.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D2BC6744-ECA1-4758-A662-D11876CBDA23}|..\\FacilityCare\\FacilityCare.csproj|c:\\users\\anto shreya\\onedrive\\desktop\\fsd_assignment\\facilitycare\\configuration\\facilityconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{97F43E47-8584-9AA2-6D77-6AE0C4983658}|MovieMaxConsoleApp.csproj|c:\\users\\anto shreya\\onedrive\\desktop\\fsd_assignment\\moviemaxconsoleapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{97F43E47-8584-9AA2-6D77-6AE0C4983658}|MovieMaxConsoleApp.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{97F43E47-8584-9AA2-6D77-6AE0C4983658}|MovieMaxConsoleApp.csproj|c:\\users\\anto shreya\\onedrive\\desktop\\fsd_assignment\\moviemaxconsoleapp\\movieshow.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{97F43E47-8584-9AA2-6D77-6AE0C4983658}|MovieMaxConsoleApp.csproj|solutionrelative:movieshow.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{97F43E47-8584-9AA2-6D77-6AE0C4983658}|MovieMaxConsoleApp.csproj|c:\\users\\anto shreya\\onedrive\\desktop\\fsd_assignment\\moviemaxconsoleapp\\theatre.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{97F43E47-8584-9AA2-6D77-6AE0C4983658}|MovieMaxConsoleApp.csproj|solutionrelative:theatre.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "README.md",
+              "DocumentMoniker": "C:\\Users\\Anto Shreya\\OneDrive\\Desktop\\FSD_Assignment\\Common booking workflow\\README.md",
+              "RelativeDocumentMoniker": "..\\Common booking workflow\\README.md",
+              "ToolTip": "C:\\Users\\Anto Shreya\\OneDrive\\Desktop\\FSD_Assignment\\Common booking workflow\\README.md",
+              "RelativeToolTip": "..\\Common booking workflow\\README.md",
+              "ViewState": "AgIAAEkAAAAAAAAAAAAAwFMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001818|",
+              "WhenOpened": "2026-12-29T14:42:00.001Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "BookingService.cs",
+              "DocumentMoniker": "C:\\Users\\Anto Shreya\\OneDrive\\Desktop\\FSD_Assignment\\Common booking workflow\\Services\\BookingService.cs",
+              "RelativeDocumentMoniker": "..\\Common booking workflow\\Services\\BookingService.cs",
+              "ToolTip": "C:\\Users\\Anto Shreya\\OneDrive\\Desktop\\FSD_Assignment\\Common booking workflow\\Services\\BookingService.cs",
+              "RelativeToolTip": "..\\Common booking workflow\\Services\\BookingService.cs",
+              "ViewState": "AgIAAFEAAAAAAAAAAAAkwGMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-29T14:41:19.859Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "BookingValidator.cs",
+              "DocumentMoniker": "C:\\Users\\Anto Shreya\\OneDrive\\Desktop\\FSD_Assignment\\Common booking workflow\\Services\\BookingValidator.cs",
+              "RelativeDocumentMoniker": "..\\Common booking workflow\\Services\\BookingValidator.cs",
+              "ToolTip": "C:\\Users\\Anto Shreya\\OneDrive\\Desktop\\FSD_Assignment\\Common booking workflow\\Services\\BookingValidator.cs",
+              "RelativeToolTip": "..\\Common booking workflow\\Services\\BookingValidator.cs",
+              "ViewState": "AgIAAEQAAAAAAAAAAAAkwFYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-29T14:41:00.575Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "LegacyHotelAdapter.cs",
+              "DocumentMoniker": "C:\\Users\\Anto Shreya\\OneDrive\\Desktop\\FSD_Assignment\\Common booking workflow\\Adapters\\LegacyHotelAdapter.cs",
+              "RelativeDocumentMoniker": "..\\Common booking workflow\\Adapters\\LegacyHotelAdapter.cs",
+              "ToolTip": "C:\\Users\\Anto Shreya\\OneDrive\\Desktop\\FSD_Assignment\\Common booking workflow\\Adapters\\LegacyHotelAdapter.cs",
+              "RelativeToolTip": "..\\Common booking workflow\\Adapters\\LegacyHotelAdapter.cs",
+              "ViewState": "AgIAAFMAAAAAAAAAAAAkwGUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-29T14:40:26.424Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "LegacyHotelProvider.cs",
+              "DocumentMoniker": "C:\\Users\\Anto Shreya\\OneDrive\\Desktop\\FSD_Assignment\\Common booking workflow\\Providers\\LegacyHotelProvider.cs",
+              "RelativeDocumentMoniker": "..\\Common booking workflow\\Providers\\LegacyHotelProvider.cs",
+              "ToolTip": "C:\\Users\\Anto Shreya\\OneDrive\\Desktop\\FSD_Assignment\\Common booking workflow\\Providers\\LegacyHotelProvider.cs",
+              "RelativeToolTip": "..\\Common booking workflow\\Providers\\LegacyHotelProvider.cs",
+              "ViewState": "AgIAACoAAAAAAAAAAAAkwDwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-29T14:39:50.96Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Anto Shreya\\OneDrive\\Desktop\\FSD_Assignment\\Common booking workflow\\Program.cs",
+              "RelativeDocumentMoniker": "..\\Common booking workflow\\Program.cs",
+              "ToolTip": "C:\\Users\\Anto Shreya\\OneDrive\\Desktop\\FSD_Assignment\\Common booking workflow\\Program.cs",
+              "RelativeToolTip": "..\\Common booking workflow\\Program.cs",
+              "ViewState": "AgIAAHgAAAAAAAAAAAAkwIoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-29T14:33:30.979Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "InternalHotelProvider.cs",
+              "DocumentMoniker": "C:\\Users\\Anto Shreya\\OneDrive\\Desktop\\FSD_Assignment\\Common booking workflow\\Providers\\InternalHotelProvider.cs",
+              "RelativeDocumentMoniker": "..\\Common booking workflow\\Providers\\InternalHotelProvider.cs",
+              "ToolTip": "C:\\Users\\Anto Shreya\\OneDrive\\Desktop\\FSD_Assignment\\Common booking workflow\\Providers\\InternalHotelProvider.cs",
+              "RelativeToolTip": "..\\Common booking workflow\\Providers\\InternalHotelProvider.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAkwCQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-29T14:39:29.688Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "IHotelBookingProvider.cs",
+              "DocumentMoniker": "C:\\Users\\Anto Shreya\\OneDrive\\Desktop\\FSD_Assignment\\Common booking workflow\\Providers\\IHotelBookingProvider.cs",
+              "RelativeDocumentMoniker": "..\\Common booking workflow\\Providers\\IHotelBookingProvider.cs",
+              "ToolTip": "C:\\Users\\Anto Shreya\\OneDrive\\Desktop\\FSD_Assignment\\Common booking workflow\\Providers\\IHotelBookingProvider.cs",
+              "RelativeToolTip": "..\\Common booking workflow\\Providers\\IHotelBookingProvider.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-29T14:39:10.107Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "LegacyBookingResponse.cs",
+              "DocumentMoniker": "C:\\Users\\Anto Shreya\\OneDrive\\Desktop\\FSD_Assignment\\Common booking workflow\\Models\\LegacyBookingResponse.cs",
+              "RelativeDocumentMoniker": "..\\Common booking workflow\\Models\\LegacyBookingResponse.cs",
+              "ToolTip": "C:\\Users\\Anto Shreya\\OneDrive\\Desktop\\FSD_Assignment\\Common booking workflow\\Models\\LegacyBookingResponse.cs",
+              "RelativeToolTip": "..\\Common booking workflow\\Models\\LegacyBookingResponse.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAkwBIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-29T14:38:36.813Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "LegacyBookingRequest.cs",
+              "DocumentMoniker": "C:\\Users\\Anto Shreya\\OneDrive\\Desktop\\FSD_Assignment\\Common booking workflow\\Models\\LegacyBookingRequest.cs",
+              "RelativeDocumentMoniker": "..\\Common booking workflow\\Models\\LegacyBookingRequest.cs",
+              "ToolTip": "C:\\Users\\Anto Shreya\\OneDrive\\Desktop\\FSD_Assignment\\Common booking workflow\\Models\\LegacyBookingRequest.cs",
+              "RelativeToolTip": "..\\Common booking workflow\\Models\\LegacyBookingRequest.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAA5wBsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-29T14:36:32.771Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "BookingHistory.cs",
+              "DocumentMoniker": "C:\\Users\\Anto Shreya\\OneDrive\\Desktop\\FSD_Assignment\\Common booking workflow\\Models\\BookingHistory.cs",
+              "RelativeDocumentMoniker": "..\\Common booking workflow\\Models\\BookingHistory.cs",
+              "ToolTip": "C:\\Users\\Anto Shreya\\OneDrive\\Desktop\\FSD_Assignment\\Common booking workflow\\Models\\BookingHistory.cs",
+              "RelativeToolTip": "..\\Common booking workflow\\Models\\BookingHistory.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAkwBIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-29T14:36:13.067Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "BookingResponse.cs",
+              "DocumentMoniker": "C:\\Users\\Anto Shreya\\OneDrive\\Desktop\\FSD_Assignment\\Common booking workflow\\Models\\BookingResponse.cs",
+              "RelativeDocumentMoniker": "..\\Common booking workflow\\Models\\BookingResponse.cs",
+              "ToolTip": "C:\\Users\\Anto Shreya\\OneDrive\\Desktop\\FSD_Assignment\\Common booking workflow\\Models\\BookingResponse.cs",
+              "RelativeToolTip": "..\\Common booking workflow\\Models\\BookingResponse.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAkwBUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-29T14:35:52.603Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "BookingRequest.cs",
+              "DocumentMoniker": "C:\\Users\\Anto Shreya\\OneDrive\\Desktop\\FSD_Assignment\\Common booking workflow\\Models\\BookingRequest.cs",
+              "RelativeDocumentMoniker": "..\\Common booking workflow\\Models\\BookingRequest.cs",
+              "ToolTip": "C:\\Users\\Anto Shreya\\OneDrive\\Desktop\\FSD_Assignment\\Common booking workflow\\Models\\BookingRequest.cs",
+              "RelativeToolTip": "..\\Common booking workflow\\Models\\BookingRequest.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAA5wBsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-29T14:35:28.143Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "README.md",
+              "DocumentMoniker": "C:\\Users\\Anto Shreya\\OneDrive\\Desktop\\FSD_Assignment\\Equipment Monitor\\README.md",
+              "RelativeDocumentMoniker": "..\\Equipment Monitor\\README.md",
+              "ToolTip": "C:\\Users\\Anto Shreya\\OneDrive\\Desktop\\FSD_Assignment\\Equipment Monitor\\README.md",
+              "RelativeToolTip": "..\\Equipment Monitor\\README.md",
+              "ViewState": "AgIAACgAAAAAAAAAAAAAwDkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001818|",
+              "WhenOpened": "2026-12-29T14:23:01.418Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "EquipmentMonitor.cs",
+              "DocumentMoniker": "C:\\Users\\Anto Shreya\\OneDrive\\Desktop\\FSD_Assignment\\Equipment Monitor\\Publisher\\EquipmentMonitor.cs",
+              "RelativeDocumentMoniker": "..\\Equipment Monitor\\Publisher\\EquipmentMonitor.cs",
+              "ToolTip": "C:\\Users\\Anto Shreya\\OneDrive\\Desktop\\FSD_Assignment\\Equipment Monitor\\Publisher\\EquipmentMonitor.cs",
+              "RelativeToolTip": "..\\Equipment Monitor\\Publisher\\EquipmentMonitor.cs",
+              "ViewState": "AgIAALcAAAAAAAAAAAAkwMkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-29T14:21:57.911Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "FailingObserver.cs",
+              "DocumentMoniker": "C:\\Users\\Anto Shreya\\OneDrive\\Desktop\\FSD_Assignment\\Equipment Monitor\\Observers\\FailingObserver.cs",
+              "RelativeDocumentMoniker": "..\\Equipment Monitor\\Observers\\FailingObserver.cs",
+              "ToolTip": "C:\\Users\\Anto Shreya\\OneDrive\\Desktop\\FSD_Assignment\\Equipment Monitor\\Observers\\FailingObserver.cs",
+              "RelativeToolTip": "..\\Equipment Monitor\\Observers\\FailingObserver.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-29T14:21:14.363Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "SafetyObserver.cs",
+              "DocumentMoniker": "C:\\Users\\Anto Shreya\\OneDrive\\Desktop\\FSD_Assignment\\Equipment Monitor\\Observers\\SafetyObserver.cs",
+              "RelativeDocumentMoniker": "..\\Equipment Monitor\\Observers\\SafetyObserver.cs",
+              "ToolTip": "C:\\Users\\Anto Shreya\\OneDrive\\Desktop\\FSD_Assignment\\Equipment Monitor\\Observers\\SafetyObserver.cs",
+              "RelativeToolTip": "..\\Equipment Monitor\\Observers\\SafetyObserver.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAkwBQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-29T14:20:53.579Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "EquipmentStatusNotification.cs",
+              "DocumentMoniker": "C:\\Users\\Anto Shreya\\OneDrive\\Desktop\\FSD_Assignment\\Equipment Monitor\\Observers\\EquipmentStatusNotification.cs",
+              "RelativeDocumentMoniker": "..\\Equipment Monitor\\Observers\\EquipmentStatusNotification.cs",
+              "ToolTip": "C:\\Users\\Anto Shreya\\OneDrive\\Desktop\\FSD_Assignment\\Equipment Monitor\\Observers\\EquipmentStatusNotification.cs",
+              "RelativeToolTip": "..\\Equipment Monitor\\Observers\\EquipmentStatusNotification.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAYwBsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-29T14:19:18.801Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "IEquipmentObserver.cs",
+              "DocumentMoniker": "C:\\Users\\Anto Shreya\\OneDrive\\Desktop\\FSD_Assignment\\Equipment Monitor\\Observers\\IEquipmentObserver.cs",
+              "RelativeDocumentMoniker": "..\\Equipment Monitor\\Observers\\IEquipmentObserver.cs",
+              "ToolTip": "C:\\Users\\Anto Shreya\\OneDrive\\Desktop\\FSD_Assignment\\Equipment Monitor\\Observers\\IEquipmentObserver.cs",
+              "RelativeToolTip": "..\\Equipment Monitor\\Observers\\IEquipmentObserver.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-29T14:18:22.296Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "AuditDepartmentObserver.cs",
+              "DocumentMoniker": "C:\\Users\\Anto Shreya\\OneDrive\\Desktop\\FSD_Assignment\\Equipment Monitor\\Observers\\AuditDepartmentObserver.cs",
+              "RelativeDocumentMoniker": "..\\Equipment Monitor\\Observers\\AuditDepartmentObserver.cs",
+              "ToolTip": "C:\\Users\\Anto Shreya\\OneDrive\\Desktop\\FSD_Assignment\\Equipment Monitor\\Observers\\AuditDepartmentObserver.cs",
+              "RelativeToolTip": "..\\Equipment Monitor\\Observers\\AuditDepartmentObserver.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAAAkwCgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-29T14:20:33.42Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "ProductionDashboardObserver.cs",
+              "DocumentMoniker": "C:\\Users\\Anto Shreya\\OneDrive\\Desktop\\FSD_Assignment\\Equipment Monitor\\Observers\\ProductionDashboardObserver.cs",
+              "RelativeDocumentMoniker": "..\\Equipment Monitor\\Observers\\ProductionDashboardObserver.cs",
+              "ToolTip": "C:\\Users\\Anto Shreya\\OneDrive\\Desktop\\FSD_Assignment\\Equipment Monitor\\Observers\\ProductionDashboardObserver.cs",
+              "RelativeToolTip": "..\\Equipment Monitor\\Observers\\ProductionDashboardObserver.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-29T14:20:10.273Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Anto Shreya\\OneDrive\\Desktop\\FSD_Assignment\\Equipment Monitor\\Program.cs",
+              "RelativeDocumentMoniker": "..\\Equipment Monitor\\Program.cs",
+              "ToolTip": "C:\\Users\\Anto Shreya\\OneDrive\\Desktop\\FSD_Assignment\\Equipment Monitor\\Program.cs",
+              "RelativeToolTip": "..\\Equipment Monitor\\Program.cs",
+              "ViewState": "AgIAAP4AAAAAAAAAAAAkwBABAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-29T14:15:58.412Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "MaintenanceObserver.cs",
+              "DocumentMoniker": "C:\\Users\\Anto Shreya\\OneDrive\\Desktop\\FSD_Assignment\\Equipment Monitor\\Observers\\MaintenanceObserver.cs",
+              "RelativeDocumentMoniker": "..\\Equipment Monitor\\Observers\\MaintenanceObserver.cs",
+              "ToolTip": "C:\\Users\\Anto Shreya\\OneDrive\\Desktop\\FSD_Assignment\\Equipment Monitor\\Observers\\MaintenanceObserver.cs",
+              "RelativeToolTip": "..\\Equipment Monitor\\Observers\\MaintenanceObserver.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAA5wBYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-29T14:19:46.528Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "EquipmentStatus.cs",
+              "DocumentMoniker": "C:\\Users\\Anto Shreya\\OneDrive\\Desktop\\FSD_Assignment\\Equipment Monitor\\Models\\EquipmentStatus.cs",
+              "RelativeDocumentMoniker": "..\\Equipment Monitor\\Models\\EquipmentStatus.cs",
+              "ToolTip": "C:\\Users\\Anto Shreya\\OneDrive\\Desktop\\FSD_Assignment\\Equipment Monitor\\Models\\EquipmentStatus.cs",
+              "RelativeToolTip": "..\\Equipment Monitor\\Models\\EquipmentStatus.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-29T14:17:40.781Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "Equipment.cs",
+              "DocumentMoniker": "C:\\Users\\Anto Shreya\\OneDrive\\Desktop\\FSD_Assignment\\Equipment Monitor\\Models\\Equipment.cs",
+              "RelativeDocumentMoniker": "..\\Equipment Monitor\\Models\\Equipment.cs",
+              "ToolTip": "C:\\Users\\Anto Shreya\\OneDrive\\Desktop\\FSD_Assignment\\Equipment Monitor\\Models\\Equipment.cs",
+              "RelativeToolTip": "..\\Equipment Monitor\\Models\\Equipment.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAkwBYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-29T14:16:24.869Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "class-diagram.md",
+              "DocumentMoniker": "C:\\Users\\Anto Shreya\\OneDrive\\Desktop\\FSD_Assignment\\FacilityCare\\class-diagram.md",
+              "RelativeDocumentMoniker": "..\\FacilityCare\\class-diagram.md",
+              "ToolTip": "C:\\Users\\Anto Shreya\\OneDrive\\Desktop\\FSD_Assignment\\FacilityCare\\class-diagram.md",
+              "RelativeToolTip": "..\\FacilityCare\\class-diagram.md",
+              "ViewState": "AgIAABYAAAAAAAAAAAAAwCEAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001818|",
+              "WhenOpened": "2026-12-29T13:55:41.102Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "README.md",
+              "DocumentMoniker": "C:\\Users\\Anto Shreya\\OneDrive\\Desktop\\FSD_Assignment\\FacilityCare\\README.md",
+              "RelativeDocumentMoniker": "..\\FacilityCare\\README.md",
+              "ToolTip": "C:\\Users\\Anto Shreya\\OneDrive\\Desktop\\FSD_Assignment\\FacilityCare\\README.md",
+              "RelativeToolTip": "..\\FacilityCare\\README.md",
+              "ViewState": "AgIAAFYAAAAAAAAAAAAAwF8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001818|",
+              "WhenOpened": "2026-12-29T13:54:10.852Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "SecurityModule.cs",
+              "DocumentMoniker": "C:\\Users\\Anto Shreya\\OneDrive\\Desktop\\FSD_Assignment\\FacilityCare\\Modules\\SecurityModule.cs",
+              "RelativeDocumentMoniker": "..\\FacilityCare\\Modules\\SecurityModule.cs",
+              "ToolTip": "C:\\Users\\Anto Shreya\\OneDrive\\Desktop\\FSD_Assignment\\FacilityCare\\Modules\\SecurityModule.cs",
+              "RelativeToolTip": "..\\FacilityCare\\Modules\\SecurityModule.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAgwBoAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-29T13:48:21.593Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "MaintenanceModule.cs",
+              "DocumentMoniker": "C:\\Users\\Anto Shreya\\OneDrive\\Desktop\\FSD_Assignment\\FacilityCare\\Modules\\MaintenanceModule.cs",
+              "RelativeDocumentMoniker": "..\\FacilityCare\\Modules\\MaintenanceModule.cs",
+              "ToolTip": "C:\\Users\\Anto Shreya\\OneDrive\\Desktop\\FSD_Assignment\\FacilityCare\\Modules\\MaintenanceModule.cs",
+              "RelativeToolTip": "..\\FacilityCare\\Modules\\MaintenanceModule.cs",
+              "ViewState": "AgIAABQAAAAAAAAAAAAkwCYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-29T13:47:59.399Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "VisitorManagement.cs",
+              "DocumentMoniker": "C:\\Users\\Anto Shreya\\OneDrive\\Desktop\\FSD_Assignment\\FacilityCare\\Modules\\VisitorManagement.cs",
+              "RelativeDocumentMoniker": "..\\FacilityCare\\Modules\\VisitorManagement.cs",
+              "ToolTip": "C:\\Users\\Anto Shreya\\OneDrive\\Desktop\\FSD_Assignment\\FacilityCare\\Modules\\VisitorManagement.cs",
+              "RelativeToolTip": "..\\FacilityCare\\Modules\\VisitorManagement.cs",
+              "ViewState": "AgIAABgAAAAAAAAAAAAkwCoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-29T13:47:34.384Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "FacilityConfiguration.cs",
+              "DocumentMoniker": "C:\\Users\\Anto Shreya\\OneDrive\\Desktop\\FSD_Assignment\\FacilityCare\\Configuration\\FacilityConfiguration.cs",
+              "RelativeDocumentMoniker": "..\\FacilityCare\\Configuration\\FacilityConfiguration.cs",
+              "ToolTip": "C:\\Users\\Anto Shreya\\OneDrive\\Desktop\\FSD_Assignment\\FacilityCare\\Configuration\\FacilityConfiguration.cs",
+              "RelativeToolTip": "..\\FacilityCare\\Configuration\\FacilityConfiguration.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAQwEIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-29T12:31:31.591Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Anto Shreya\\OneDrive\\Desktop\\FSD_Assignment\\FacilityCare\\Program.cs",
+              "RelativeDocumentMoniker": "..\\FacilityCare\\Program.cs",
+              "ToolTip": "C:\\Users\\Anto Shreya\\OneDrive\\Desktop\\FSD_Assignment\\FacilityCare\\Program.cs",
+              "RelativeToolTip": "..\\FacilityCare\\Program.cs",
+              "ViewState": "AgIAAPkAAAAAAAAAAAAkwAUBAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-29T12:29:03.901Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "MovieShow.cs",
+              "DocumentMoniker": "C:\\Users\\Anto Shreya\\OneDrive\\Desktop\\FSD_Assignment\\MovieMaxConsoleApp\\MovieShow.cs",
+              "RelativeDocumentMoniker": "MovieShow.cs",
+              "ToolTip": "C:\\Users\\Anto Shreya\\OneDrive\\Desktop\\FSD_Assignment\\MovieMaxConsoleApp\\MovieShow.cs",
+              "RelativeToolTip": "MovieShow.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-28T04:28:46.428Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "Theatre.cs",
+              "DocumentMoniker": "C:\\Users\\Anto Shreya\\OneDrive\\Desktop\\FSD_Assignment\\MovieMaxConsoleApp\\Theatre.cs",
+              "RelativeDocumentMoniker": "Theatre.cs",
+              "ToolTip": "C:\\Users\\Anto Shreya\\OneDrive\\Desktop\\FSD_Assignment\\MovieMaxConsoleApp\\Theatre.cs",
+              "RelativeToolTip": "Theatre.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-28T04:27:46.4Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Anto Shreya\\OneDrive\\Desktop\\FSD_Assignment\\MovieMaxConsoleApp\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\Anto Shreya\\OneDrive\\Desktop\\FSD_Assignment\\MovieMaxConsoleApp\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAADMDAAAAAAAAAAAkwEUDAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-28T04:20:06.117Z",
+              "OwnerCaption": "%2"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

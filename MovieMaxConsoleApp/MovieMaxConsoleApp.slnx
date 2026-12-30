@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="../Common booking workflow/Common booking workflow.csproj" Id="815550ed-6bba-4d2f-a85a-d2f6570da644" />
+  <Project Path="../Equipment Monitor/Equipment Monitor.csproj" Id="4bf40bc6-4067-4bc8-a453-9b662cd4c44e" />
+  <Project Path="../FacilityCare/FacilityCare.csproj" Id="d2bc6744-eca1-4758-a662-d11876cbda23" />
+  <Project Path="MovieMaxConsoleApp.csproj" />
+</Solution>

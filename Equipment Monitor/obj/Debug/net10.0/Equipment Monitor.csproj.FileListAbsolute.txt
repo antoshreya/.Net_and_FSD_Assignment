@@ -1,0 +1,4 @@
+C:\Users\Anto Shreya\OneDrive\Desktop\FSD_Assignment\Equipment Monitor\obj\Debug\net10.0\Equipment Monitor.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Anto Shreya\OneDrive\Desktop\FSD_Assignment\Equipment Monitor\obj\Debug\net10.0\Equipment Monitor.AssemblyInfoInputs.cache
+C:\Users\Anto Shreya\OneDrive\Desktop\FSD_Assignment\Equipment Monitor\obj\Debug\net10.0\Equipment Monitor.AssemblyInfo.cs
+C:\Users\Anto Shreya\OneDrive\Desktop\FSD_Assignment\Equipment Monitor\obj\Debug\net10.0\Equipment Monitor.csproj.CoreCompileInputs.cache
